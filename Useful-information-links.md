@@ -3,3 +3,6 @@ Dan Abramov on how 100% coverage unrealistic is:
 
 4 ways of using the GQL API with and without apollo:
 * https://dev-blog.apollodata.com/4-simple-ways-to-call-a-graphql-api-a6807bcdb355
+
+Online playground for the GithUb GraphQL API
+* https://developer.github.com/v4/explorer/
