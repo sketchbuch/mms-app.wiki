@@ -6,3 +6,7 @@ Dan Abramov on how 100% coverage unrealistic is:
 
 Online playground for the GithUb GraphQL API
 * https://developer.github.com/v4/explorer/
+
+Testing async Action creators
+* https://www.leighhalliday.com/mocking-axios-in-jest-testing-async-functions
+* https://redux.js.org/recipes/writing-tests
