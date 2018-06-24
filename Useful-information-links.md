@@ -2,4 +2,4 @@ Dan Abramov on how 100% coverage unrealistic is:
 * https://github.com/facebook/create-react-app/issues/1386
 
 4 ways of using the GQL API with and without apollo:
-** https://dev-blog.apollodata.com/4-simple-ways-to-call-a-graphql-api-a6807bcdb355
+* https://dev-blog.apollodata.com/4-simple-ways-to-call-a-graphql-api-a6807bcdb355
