@@ -14,3 +14,4 @@ Testing async Action creators
 Graph QL API Usage
 * https://stackoverflow.com/questions/49078788/using-github-api-v4-graphql-to-find-all-open-issues-belonging-to-repositories-ow?rq=1
 * https://developer.github.com/v4/guides/migrating-from-rest/
+* https://help.github.com/articles/searching-issues-and-pull-requests/#search-within-a-users-or-organizations-repositories
