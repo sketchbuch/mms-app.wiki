@@ -16,3 +16,6 @@ Graph QL API Usage
 * https://developer.github.com/v4/guides/migrating-from-rest/
 * https://help.github.com/articles/searching-issues-and-pull-requests/#search-within-a-users-or-organizations-repositories
 * How to page: https://gist.github.com/obahareth/d974afa16ac84182abc293b306e25928
+
+Testing Graph QL Schemas:
+* https://hackernoon.com/extensive-graphql-testing-57e8760f1c25
